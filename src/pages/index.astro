@@ -1,6 +1,7 @@
 ---
 import "../styles/fonts.css";
 import "../styles/landing.css";
+import Analytics from "../components/Analytics.astro";
 import Demo from "../components/landing/Demo.astro";
 import { byOs, packageLabel, type Installers } from "../lib/installers";
 
@@ -94,6 +95,7 @@ const platforms = [
         if (theme === "light" || theme === "dark") document.documentElement.dataset.theme = theme;
       } catch {}
     </script>
+    <Analytics />
   </head>
   <body>
     <a class="skip" href="#main">本文へ</a>
@@ -351,6 +353,7 @@ const platforms = [
         <a href="/docs/concept/">考え方</a>
         <a href={repository}>ソースコード</a>
         <a href="https://github.com/kanaemi-app/kanaemi-dict">辞書</a>
+        <a href="/docs/privacy/">プライバシー</a>
         <a href={`${repository}/issues`}>不具合を知らせる</a>
       </nav>
       <p class="footer-legal">

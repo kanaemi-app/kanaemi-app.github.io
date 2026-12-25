@@ -35,6 +35,7 @@ export default defineConfig({
         baseUrl: "https://github.com/kanaemi-app/kanaemi-app.github.io/edit/main/",
       },
       components: {
+        Head: "./src/components/Head.astro",
         PageTitle: "./src/components/PageTitle.astro",
       },
       customCss: ["./src/styles/fonts.css", "./src/styles/starlight.css"],
@@ -96,6 +97,7 @@ export default defineConfig({
             { label: "考え方", slug: "docs/concept" },
             { label: "困ったとき", slug: "docs/troubleshooting" },
             { label: "リリースの履歴", link: "/docs/releases/" },
+            { label: "プライバシー", slug: "docs/privacy" },
           ],
         },
       ],
