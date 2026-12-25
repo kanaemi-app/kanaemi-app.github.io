@@ -4,7 +4,7 @@ import starlight from "@astrojs/starlight";
 import { satteri } from "@astrojs/markdown-satteri";
 import { splitTypedKeys } from "./src/lib/typed-keys.ts";
 
-const site = "https://kanaemi-app.github.io";
+const site = "https://kanaemi.lambdalisue.com";
 
 export default defineConfig({
   site,

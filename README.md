@@ -1,13 +1,13 @@
 # Kanaemi Site
 
-[Kanaemi](https://github.com/kanaemi-app/kanaemi) のランディングページと利用者向けのドキュメント。[kanaemi-app.github.io](https://kanaemi-app.github.io) で公開している。
+[Kanaemi](https://github.com/kanaemi-app/kanaemi) のランディングページと利用者向けのドキュメント。[kanaemi.lambdalisue.com](https://kanaemi.lambdalisue.com) で公開している。
 
 ## 使っているもの
 
 - ドキュメントは [Astro](https://astro.build) と [Starlight](https://starlight.astro.build) で作る。サイドバー、全文検索（Pagefind）、ライトとダークのテーマ、目次は Starlight に付いてくる。
 - ランディングページ（`src/pages/index.astro`）は Starlight の外にある、独自のスタイルを持つふつうの Astro のページ。
 - フォントはブランドの書体、Quicksand と Zen Maru Gothic。Fontsource を通して、このサイトから配る。
-- `main` に push するたびに、`.github/workflows/deploy.yml` が GitHub Pages に公開する。
+- `main` に push するたびに、`.github/workflows/deploy.yml` が GitHub Pages に公開する。独自ドメインはリポジトリの Pages の設定に置く。この公開のしかたでは、`CNAME` ファイルは効かない。
 
 ## 開発
 
