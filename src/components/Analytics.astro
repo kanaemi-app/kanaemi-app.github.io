@@ -1,0 +1,19 @@
+---
+// Google Tag Manager's own snippet, left out of the dev server so that writing
+// the site does not count as visiting it. The author's other sites under
+// lambdalisue.com share the container; the reports tell them apart by host name.
+const container = "GTM-5K4BML99";
+---
+
+{
+  import.meta.env.PROD && (
+    <>
+      <script is:inline async src={`https://www.googletagmanager.com/gtm.js?id=${container}`} />
+      <script is:inline>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+      </script>
+    </>
+  )
+}

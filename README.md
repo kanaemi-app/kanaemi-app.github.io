@@ -29,6 +29,8 @@ src/
 │   └── docs/releases.astro    # リリースの履歴。src/data/releases.json から作る
 ├── components/
 │   ├── landing/Demo.astro     # 冒頭の打鍵のデモ
+│   ├── Analytics.astro        # Google タグマネージャーのタグ。本番のビルドにだけ入る
+│   ├── Head.astro             # Starlight の head に、そのタグを足したもの
 │   ├── ThemedFigure.astro     # ドキュメントの図（ライトとダークの組）
 │   ├── Screencast.astro       # macOS で Kanaemi を使っているところの短い動画
 │   ├── Screenshot.astro       # 設定アプリの画面（ライトとダークの組）
